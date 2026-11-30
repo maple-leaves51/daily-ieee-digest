@@ -2477,6 +2477,20 @@
       "title": "Four Quadrants Operations of Single-Stage CSI With Discharge Path in Motor Drives Applications",
       "journal": "IEEE Transactions on Industrial Electronics",
       "url": "https://doi.org/10.1109/tie.2026.3679792"
+    },
+    {
+      "date": "2026-11-30",
+      "doi": "10.1109/tro.2026.3721783",
+      "title": "Fetal SLAM: Monocular Endoscopic SLAM in Low-Texture Environment for Fetal Surgery",
+      "journal": "IEEE Transactions on Robotics",
+      "url": "https://doi.org/10.1109/tro.2026.3721783"
+    },
+    {
+      "date": "2026-11-30",
+      "doi": "10.1109/tro.2026.3734126",
+      "title": "From Ill-Posed to Well-Posed: A Decomposition Framework for Reliable Robot Learning With Foundation Models",
+      "journal": "IEEE Transactions on Robotics",
+      "url": "https://doi.org/10.1109/tro.2026.3734126"
     }
   ],
   "digests": []
