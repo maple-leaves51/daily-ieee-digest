@@ -2491,6 +2491,20 @@
       "title": "From Ill-Posed to Well-Posed: A Decomposition Framework for Reliable Robot Learning With Foundation Models",
       "journal": "IEEE Transactions on Robotics",
       "url": "https://doi.org/10.1109/tro.2026.3734126"
+    },
+    {
+      "date": "2026-12-01",
+      "doi": "10.1109/tro.2026.3697183",
+      "title": "Fast and Scalable Game-Theoretic Trajectory Planning With Intentional Uncertainties",
+      "journal": "IEEE Transactions on Robotics",
+      "url": "https://doi.org/10.1109/tro.2026.3697183"
+    },
+    {
+      "date": "2026-12-01",
+      "doi": "10.1109/tro.2025.3645884",
+      "title": "Probabilistic Modeling and Control for Multi-UAV Search Over Uneven Terrain",
+      "journal": "IEEE Transactions on Robotics",
+      "url": "https://doi.org/10.1109/tro.2025.3645884"
     }
   ],
   "digests": []
