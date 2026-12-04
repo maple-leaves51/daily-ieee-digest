@@ -2519,6 +2519,20 @@
       "title": "CENIC: Convex Error-Controlled Numerical Integration for Contact",
       "journal": "IEEE Transactions on Robotics",
       "url": "https://doi.org/10.1109/tro.2026.3758957"
+    },
+    {
+      "date": "2026-12-04",
+      "doi": "10.1109/tie.2026.3679828",
+      "title": "Displacement Harmonic-Based Control Strategy for Compensation of Static Eccentricity and Resulting Disturbances in Bearingless Motors",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3679828"
+    },
+    {
+      "date": "2026-12-04",
+      "doi": "10.1109/tie.2026.3684170",
+      "title": "Nonlinear Predictive Control of Autonomous Underwater Vehicles With Triggering-Based Acoustic Localization",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3684170"
     }
   ],
   "digests": []
