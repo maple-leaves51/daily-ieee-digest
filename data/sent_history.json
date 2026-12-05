@@ -2533,6 +2533,20 @@
       "title": "Nonlinear Predictive Control of Autonomous Underwater Vehicles With Triggering-Based Acoustic Localization",
       "journal": "IEEE Transactions on Industrial Electronics",
       "url": "https://doi.org/10.1109/tie.2026.3684170"
+    },
+    {
+      "date": "2026-12-05",
+      "doi": "10.1109/tac.2026.3715084",
+      "title": "Optimal Trajectory Tracking Control of Quadrotor Autonomous Aerial Vehicle: A Predefined-Time Reinforcement Learning Approach",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3715084"
+    },
+    {
+      "date": "2026-12-05",
+      "doi": "10.1109/tac.2026.3707508",
+      "title": "Safe Learning Control With Optimality and Stability Guarantees",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3707508"
     }
   ],
   "digests": []
