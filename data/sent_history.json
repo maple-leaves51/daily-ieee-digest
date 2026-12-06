@@ -2547,6 +2547,20 @@
       "title": "Safe Learning Control With Optimality and Stability Guarantees",
       "journal": "IEEE Transactions on Automatic Control",
       "url": "https://doi.org/10.1109/tac.2026.3707508"
+    },
+    {
+      "date": "2026-12-06",
+      "doi": "10.1109/tac.2026.3711943",
+      "title": "Distributed Direct Data-Driven Control With Stability and Persistent Excitation Guarantees",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3711943"
+    },
+    {
+      "date": "2026-12-06",
+      "doi": "10.1109/tac.2026.3706001",
+      "title": "Stability Condition and Optimal Scheduling for Remote State Estimation Over Wireless Networks",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3706001"
     }
   ],
   "digests": []
