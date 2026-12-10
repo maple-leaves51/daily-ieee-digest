@@ -2582,6 +2582,20 @@
       "title": "RGMT: Robust and Generalized Humanoid Motion Tracking",
       "journal": "IEEE Transactions on Robotics",
       "url": "https://doi.org/10.1109/tro.2026.3758956"
+    },
+    {
+      "date": "2026-12-10",
+      "doi": "10.1109/tac.2026.3716907",
+      "title": "Unifying Complementarity Constraints and Control Barrier Functions for Safe Whole-Body Robot Control",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3716907"
+    },
+    {
+      "date": "2026-12-10",
+      "doi": "10.1109/tac.2026.3719544",
+      "title": "Data-Driven Existence and Design of Target Output Controllers",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3719544"
     }
   ],
   "digests": [
