@@ -2596,6 +2596,20 @@
       "title": "Data-Driven Existence and Design of Target Output Controllers",
       "journal": "IEEE Transactions on Automatic Control",
       "url": "https://doi.org/10.1109/tac.2026.3719544"
+    },
+    {
+      "date": "2026-12-11",
+      "doi": "10.1109/tac.2026.3715115",
+      "title": "On Min–Max Robust Data-Driven Predictive Control Considering Nonunique Solutions to Behavioral Representation",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3715115"
+    },
+    {
+      "date": "2026-12-11",
+      "doi": "10.1109/tac.2026.3719246",
+      "title": "Koopman Meets Limited Bandwidth: Effect of Quantization on Data-Driven Linear Prediction and Control of Nonlinear Systems",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3719246"
     }
   ],
   "digests": [
