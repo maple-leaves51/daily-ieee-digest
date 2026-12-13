@@ -2610,6 +2610,20 @@
       "title": "Koopman Meets Limited Bandwidth: Effect of Quantization on Data-Driven Linear Prediction and Control of Nonlinear Systems",
       "journal": "IEEE Transactions on Automatic Control",
       "url": "https://doi.org/10.1109/tac.2026.3719246"
+    },
+    {
+      "date": "2026-12-13",
+      "doi": "10.1109/tie.2026.3695174",
+      "title": "Physics-Guided Neural Disturbance Observer Based Saturated Barrier-Adaptive Sliding Mode Control for 4WIS/4WID Vehicle Trajectory Tracking",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3695174"
+    },
+    {
+      "date": "2026-12-13",
+      "doi": "10.1109/tie.2026.3690825",
+      "title": "Prescribed-Time ESO-Based Robust Repetitive Learning Control for Cable-Driven Rehabilitation Exoskeleton Robots",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3690825"
     }
   ],
   "digests": [
