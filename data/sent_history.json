@@ -2624,6 +2624,20 @@
       "title": "Prescribed-Time ESO-Based Robust Repetitive Learning Control for Cable-Driven Rehabilitation Exoskeleton Robots",
       "journal": "IEEE Transactions on Industrial Electronics",
       "url": "https://doi.org/10.1109/tie.2026.3690825"
+    },
+    {
+      "date": "2026-12-15",
+      "doi": "10.1109/tie.2026.3692850",
+      "title": "Event-Triggered Adaptive Robust Backstepping Fault-Tolerant Control for Integrated Trajectory Tracking and Driving Stability of Intelligent Vehicles Under Multiple Actuator Faults",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3692850"
+    },
+    {
+      "date": "2026-12-15",
+      "doi": "10.1109/tie.2026.3690866",
+      "title": "Model-Free Predictive Current Control of a Hybrid Excited Axial Flux PM Motor Based on Multiregional Disturbance Observer",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3690866"
     }
   ],
   "digests": [
