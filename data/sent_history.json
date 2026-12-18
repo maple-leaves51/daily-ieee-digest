@@ -2645,6 +2645,20 @@
       "title": "Transforming Monolithic Foundation Models Into Embodied Multiagent Architectures for Human–Robot Collaboration",
       "journal": "IEEE Transactions on Robotics",
       "url": "https://doi.org/10.1109/tro.2026.3751844"
+    },
+    {
+      "date": "2026-12-18",
+      "doi": "10.1109/tie.2026.3697459",
+      "title": "A Computationally Efficient Codesign of State Observer and Identifier for Weak-Excitation Robust Control of Embedded Robotic Systems",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3697459"
+    },
+    {
+      "date": "2026-12-18",
+      "doi": "10.1109/tie.2026.3697443",
+      "title": "Learning-Based Resilient State Estimation and Control for Autonomous Vehicles With Online Signal Restoration",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3697443"
     }
   ],
   "digests": [
