@@ -2659,6 +2659,20 @@
       "title": "Learning-Based Resilient State Estimation and Control for Autonomous Vehicles With Online Signal Restoration",
       "journal": "IEEE Transactions on Industrial Electronics",
       "url": "https://doi.org/10.1109/tie.2026.3697443"
+    },
+    {
+      "date": "2026-12-19",
+      "doi": "10.1109/tie.2026.3697466",
+      "title": "HydroSwarm: A Fluid-Inspired Distributed Control Framework for Multirobot Shape Formation",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3697466"
+    },
+    {
+      "date": "2026-12-19",
+      "doi": "10.1109/tie.2026.3695169",
+      "title": "Open-Circuit Fault Diagnosis of Voltage Source Inverters Based on Microfeature Extraction and Third-Order Tracking Differentiator",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3695169"
     }
   ],
   "digests": [
