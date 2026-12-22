@@ -2673,6 +2673,20 @@
       "title": "Open-Circuit Fault Diagnosis of Voltage Source Inverters Based on Microfeature Extraction and Third-Order Tracking Differentiator",
       "journal": "IEEE Transactions on Industrial Electronics",
       "url": "https://doi.org/10.1109/tie.2026.3695169"
+    },
+    {
+      "date": "2026-12-22",
+      "doi": "10.1109/tie.2026.3675227",
+      "title": "Sensorless Control of Syn-RL Motor Based on Complex Vector Disturbance Observer for Vehicular Propulsion",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3675227"
+    },
+    {
+      "date": "2026-12-22",
+      "doi": "10.1109/tie.2026.3695184",
+      "title": "Inductance Parameter-Free Current Control of NPC Converters Via Period-Based Time Delay Estimation",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3695184"
     }
   ],
   "digests": [
