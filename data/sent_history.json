@@ -2687,6 +2687,20 @@
       "title": "Inductance Parameter-Free Current Control of NPC Converters Via Period-Based Time Delay Estimation",
       "journal": "IEEE Transactions on Industrial Electronics",
       "url": "https://doi.org/10.1109/tie.2026.3695184"
+    },
+    {
+      "date": "2026-12-23",
+      "doi": "10.1109/tac.2026.3708411",
+      "title": "Sparse Robust Optimal Control in Continuous-Time: A Computationally Viable Approach",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3708411"
+    },
+    {
+      "date": "2026-12-23",
+      "doi": "10.1109/tac.2026.3725990",
+      "title": "Distributed Control of Leader–Follower Stochastic Multiagent Systems—A Hierarchical and Dynamic Event-Triggered Approach",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3725990"
     }
   ],
   "digests": [
