@@ -2701,6 +2701,20 @@
       "title": "Distributed Control of Leader–Follower Stochastic Multiagent Systems—A Hierarchical and Dynamic Event-Triggered Approach",
       "journal": "IEEE Transactions on Automatic Control",
       "url": "https://doi.org/10.1109/tac.2026.3725990"
+    },
+    {
+      "date": "2026-12-24",
+      "doi": "10.1109/tac.2026.3723759",
+      "title": "Nonadaptive Distributed State Estimation for Discrete-Time Jointly Observable Uncertain Linear Systems",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3723759"
+    },
+    {
+      "date": "2026-12-24",
+      "doi": "10.1109/tac.2026.3719216",
+      "title": "A Complex Spatial Frequency Approach to Optimal Control of Finite-Extent Linear Evolution Systems",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3719216"
     }
   ],
   "digests": [
