@@ -2715,6 +2715,20 @@
       "title": "A Complex Spatial Frequency Approach to Optimal Control of Finite-Extent Linear Evolution Systems",
       "journal": "IEEE Transactions on Automatic Control",
       "url": "https://doi.org/10.1109/tac.2026.3719216"
+    },
+    {
+      "date": "2026-12-25",
+      "doi": "10.1109/tie.2026.3690770",
+      "title": "Model Predictive Control for an Integrated Power-Pulsation Buffer Four-Cell Flying-Capacitor PFC Converter",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3690770"
+    },
+    {
+      "date": "2026-12-25",
+      "doi": "10.1109/tie.2026.3658690",
+      "title": "A Unified Full Speed Domain Rotor Position and Speed Estimation Method Based on Adaptive Multifrequency State Observer for IPMSM Sensorless Drives",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3658690"
     }
   ],
   "digests": [
