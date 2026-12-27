@@ -2743,6 +2743,20 @@
       "title": "Learning From a Steady Hand: A Weakly Supervised Agent for Robot Assistance Under Microscopy",
       "journal": "IEEE Transactions on Robotics",
       "url": "https://doi.org/10.1109/tro.2026.3744514"
+    },
+    {
+      "date": "2026-12-27",
+      "doi": "10.1109/tie.2026.3702170",
+      "title": "MWAO-Based Data-Driven Predictive Control for\n                    <i>LC</i>\n                    -Filtered Voltage Source Inverters",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3702170"
+    },
+    {
+      "date": "2026-12-27",
+      "doi": "10.1109/tie.2026.3697470",
+      "title": "High Precision Position Control of High Overload Permanent Magnet Synchronous Motor for Cooperative Robot",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3697470"
     }
   ],
   "digests": [
