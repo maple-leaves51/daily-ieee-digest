@@ -2757,6 +2757,20 @@
       "title": "High Precision Position Control of High Overload Permanent Magnet Synchronous Motor for Cooperative Robot",
       "journal": "IEEE Transactions on Industrial Electronics",
       "url": "https://doi.org/10.1109/tie.2026.3697470"
+    },
+    {
+      "date": "2026-12-28",
+      "doi": "10.1109/tie.2026.3697467",
+      "title": "Enhanced Model Predictive Current Control Enabling Continuous Trajectory Tracking in PMSM Flux-Weakening Operation",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3697467"
+    },
+    {
+      "date": "2026-12-28",
+      "doi": "10.1109/tie.2026.3697472",
+      "title": "Large-Signal Stability Assessment of Onboard Hybrid Power Supply Systems Based on Region of Attraction Estimation",
+      "journal": "IEEE Transactions on Industrial Electronics",
+      "url": "https://doi.org/10.1109/tie.2026.3697472"
     }
   ],
   "digests": [
