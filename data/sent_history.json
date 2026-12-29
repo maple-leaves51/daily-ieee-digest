@@ -2771,6 +2771,20 @@
       "title": "Large-Signal Stability Assessment of Onboard Hybrid Power Supply Systems Based on Region of Attraction Estimation",
       "journal": "IEEE Transactions on Industrial Electronics",
       "url": "https://doi.org/10.1109/tie.2026.3697472"
+    },
+    {
+      "date": "2026-12-29",
+      "doi": "10.1109/tro.2026.3754505",
+      "title": "A Hierarchical Onboard Vision–Language–Navigation Framework for Aerial Robots in Complex Environments",
+      "journal": "IEEE Transactions on Robotics",
+      "url": "https://doi.org/10.1109/tro.2026.3754505"
+    },
+    {
+      "date": "2026-12-29",
+      "doi": "10.1109/tro.2026.3738468",
+      "title": "Expanding the Workspace of Electromagnetic Navigation Systems Using Dynamic Feedback for Single- and Multi-agent Control",
+      "journal": "IEEE Transactions on Robotics",
+      "url": "https://doi.org/10.1109/tro.2026.3738468"
     }
   ],
   "digests": [
