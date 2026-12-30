@@ -2785,6 +2785,20 @@
       "title": "Expanding the Workspace of Electromagnetic Navigation Systems Using Dynamic Feedback for Single- and Multi-agent Control",
       "journal": "IEEE Transactions on Robotics",
       "url": "https://doi.org/10.1109/tro.2026.3738468"
+    },
+    {
+      "date": "2026-12-30",
+      "doi": "10.1109/tac.2026.3708412",
+      "title": "Data-Driven Control Based on Control Barrier Functions With Recursive Feasibility Guarantee",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3708412"
+    },
+    {
+      "date": "2026-12-30",
+      "doi": "10.1109/tac.2026.3711933",
+      "title": "Fast Switching in Mixed-Integer Model Predictive Control",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3711933"
     }
   ],
   "digests": [
