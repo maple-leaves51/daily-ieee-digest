@@ -2799,6 +2799,20 @@
       "title": "Fast Switching in Mixed-Integer Model Predictive Control",
       "journal": "IEEE Transactions on Automatic Control",
       "url": "https://doi.org/10.1109/tac.2026.3711933"
+    },
+    {
+      "date": "2026-12-31",
+      "doi": "10.1109/tac.2026.3727161",
+      "title": "Data-Driven Iterative Learning Control of Continuous-Time Systems: A Chebyshev Basis Approach",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3727161"
+    },
+    {
+      "date": "2026-12-31",
+      "doi": "10.1109/tac.2026.3724422",
+      "title": "Bridging Model Reference Adaptive Control and Data Informativity",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3724422"
     }
   ],
   "digests": [
