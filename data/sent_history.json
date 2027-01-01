@@ -2813,6 +2813,20 @@
       "title": "Bridging Model Reference Adaptive Control and Data Informativity",
       "journal": "IEEE Transactions on Automatic Control",
       "url": "https://doi.org/10.1109/tac.2026.3724422"
+    },
+    {
+      "date": "2027-01-01",
+      "doi": "10.1109/tac.2026.3730330",
+      "title": "Data-Driven Control of Continuous-Time Systems: A Synthesis-Operator Approach",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3730330"
+    },
+    {
+      "date": "2027-01-01",
+      "doi": "10.1109/tac.2026.3723761",
+      "title": "Differentially Private State Estimation Over 1-Bit Communication Networks: An Optimal Accuracy–Privacy Tradeoff",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3723761"
     }
   ],
   "digests": [
