@@ -2827,6 +2827,20 @@
       "title": "Differentially Private State Estimation Over 1-Bit Communication Networks: An Optimal Accuracy–Privacy Tradeoff",
       "journal": "IEEE Transactions on Automatic Control",
       "url": "https://doi.org/10.1109/tac.2026.3723761"
+    },
+    {
+      "date": "2027-01-02",
+      "doi": "10.1109/tac.2026.3727212",
+      "title": "Robust Quantum Control via a Model Predictive Control Strategy",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3727212"
+    },
+    {
+      "date": "2027-01-02",
+      "doi": "10.1109/tac.2026.3721385",
+      "title": "Distributed State Estimation: A Hybrid Time/Event-Triggered Strategy",
+      "journal": "IEEE Transactions on Automatic Control",
+      "url": "https://doi.org/10.1109/tac.2026.3721385"
     }
   ],
   "digests": [
